@@ -5,7 +5,7 @@
 - 💼 Currently a **Front End / AEM Developer at Old Dominion Freight Line**, building custom AEM components with HTL/Sightly and Sling Models, integrating third-party APIs, and leading front-end performance work
 - 🧑‍🏫 I mentor junior developers on AEM best practices, front-end standards and code reviews
 - 🎓 Graduate of the DigitalCrafts Full Stack Web Development program
-- 🌐 Portfolio: [chasechildersdev.netlify.app](https://chasechildersdev.vercel.app/)
+- 🌐 Portfolio: [chasechildersdev.vercel.app](https://chasechildersdev.vercel.app/)
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/chasechildersdev/) or at chasechilders12@gmail.com
 
 ## 🛠️ Technical Skills
